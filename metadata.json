@@ -1,0 +1,6 @@
+{
+  "name": "Sonecando",
+  "description": "Alarme de localização totalmente funcional e responsivo baseado em geofence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
